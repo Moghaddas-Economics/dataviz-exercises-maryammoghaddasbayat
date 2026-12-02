@@ -11,8 +11,8 @@ st.set_page_config(page_title="CO₂ Emissions Explorer", layout="wide")
 # and on Streamlit Community Cloud (repo/week10/app.py -> repo/data/...).
 @st.cache_data
 def load_data():
-   # path = Path(__file__).resolve().parent.parent / "data" / "co2_emissions.csv"
-    path = Path(__file__).resolve().parent / "Data" / "co2_emissions.csv"
+    path = Path(__file__).resolve().parent.parent / "data" / "co2_emissions.csv"
+   # path = Path(__file__).resolve().parent / "Data" / "co2_emissions.csv"
     return pd.read_csv(path)
 
 
